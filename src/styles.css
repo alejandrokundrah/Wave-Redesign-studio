@@ -1871,3 +1871,22 @@ body {
 .feature-card .explore-button .accent-dot {
   background: url("/favicon.png") center / contain no-repeat;
 }
+/* One readable size for the Wave icon on every button */
+.pill-button .accent-dot,
+.feature-card .explore-button .accent-dot {
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+}
+@media (min-width: 761px) {
+  .intro-actions .pill-button .accent-dot,
+  .section-heading .pill-button .accent-dot,
+  .feature-card .explore-button .accent-dot {
+    width: calc(22 * var(--u));
+    height: calc(22 * var(--u));
+  }
+  .page-section .pill-button .accent-dot {
+    width: 24px;
+    height: 24px;
+  }
+}
