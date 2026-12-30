@@ -185,7 +185,7 @@ function Home() {
                 </span>
               ))}
             </div>
-            <p>L’argent, sans complications //</p>
+            <p>L’argent, sans complications</p>
           </div>
         </div>
         <button
