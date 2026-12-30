@@ -2051,3 +2051,99 @@ body {
     margin-top: calc(20 * var(--u));
   }
 }
+/* ---------- Business page ---------- */
+.biz-hero-art {
+  display: grid;
+  place-items: center;
+  min-width: 0;
+  min-height: 480px;
+  border-radius: 24px;
+  overflow: hidden;
+  background: #dceafb;
+}
+.biz-hero-art img {
+  width: 100%;
+  height: auto;
+}
+.biz-row {
+  display: grid;
+  grid-template-columns: 2fr 3fr;
+  gap: 44px;
+  align-items: center;
+}
+.biz-row > * {
+  min-width: 0;
+}
+.biz-row.flip > div {
+  order: 2;
+}
+.biz-row p {
+  margin-top: 18px;
+  line-height: 1.65;
+  color: var(--muted-foreground);
+}
+.biz-row ul {
+  list-style: none;
+  margin: 22px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+  font-size: 14px;
+}
+.biz-row li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.biz-row li svg {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  padding: 4px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+.biz-art {
+  margin: 0;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  border-radius: 23px;
+  background: linear-gradient(150deg, #c3d9f2 40%, #cdf5a6);
+}
+.biz-art img {
+  width: 100%;
+  height: auto;
+}
+.biz-art.app,
+.biz-art.collect {
+  padding: 0;
+  background: none;
+}
+.biz-art.app img,
+.biz-art.collect img {
+  max-height: 520px;
+  object-fit: cover;
+  border-radius: 23px;
+}
+.biz-art.app img {
+  max-width: 460px;
+}
+.biz-art.api img {
+  max-width: 300px;
+}
+@media (max-width: 760px) {
+  .biz-hero-art {
+    min-height: 260px;
+  }
+  .biz-row {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .biz-row.flip > div {
+    order: 0;
+  }
+  .biz-art {
+    padding: 10px;
+  }
+}

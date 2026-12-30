@@ -5,8 +5,9 @@ export const links = {
   playStore: "https://play.google.com/store/apps/details?id=com.wave.personal",
   appStore: "https://itunes.apple.com/sn/app/wave-mobile-money/id1523884528",
   english: "https://www.wave.com/en/",
-  business: `${site}/business/`,
-  about: `${site}/about/`,
+  business: "/business",
+  sales: "https://wkf.ms/3yzaobQ",
+  about: "/about",
   careers: `${site}/careers/`,
   blog: `${site}/blog/`,
 };
