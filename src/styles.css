@@ -1233,3 +1233,21 @@ body { background: var(--card); }
   .brand-logo { height: 58px; }
   .feature-card { height: 560px; }
 }
+/* Framed hero: a thin white margin with curved corners all round */
+.site-shell { --frame: 12px; --curve: 28px; padding: var(--frame) var(--frame) 0; }
+.opening { border-radius: var(--curve); }
+.sky-photo { border-radius: var(--curve) 0 0 var(--curve); }
+.scroll-button { bottom: -1px; }
+@media (min-width: 761px) {
+  .opening { min-height: max(674px, calc(100svh - 2 * var(--frame))); }
+}
+@media (max-width: 760px) {
+  .site-shell { --frame: 8px; --curve: 24px; }
+  .sky-photo { border-radius: var(--curve) var(--curve) 0 0; }
+  .scroll-button { bottom: -1px; }
+}
+/* Phones: leave room so the chat photo isn't covered by the headline card */
+@media (max-width: 760px) {
+  .photo-side { height: 520px; }
+  .sky-photo { height: 530px; }
+}
