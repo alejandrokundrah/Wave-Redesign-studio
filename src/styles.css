@@ -639,7 +639,8 @@ h3 {
   flex-direction: column;
   margin-top: 10px;
 }
-.dialog-menu button {
+.dialog-menu button,
+.dialog-menu a {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -1847,11 +1848,6 @@ body {
   }
 }
 /* ---------- About page ---------- */
-.dialog-menu a {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-}
 .about-hero {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -2146,4 +2142,7 @@ body {
   .biz-art {
     padding: 10px;
   }
+}
+.dialog-menu > :last-child {
+  border-bottom: 0;
 }
