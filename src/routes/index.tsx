@@ -162,11 +162,15 @@ function Home() {
               <Logo />
             </div>
             <button className="menu-button" onClick={() => setActive("menu")}>
-              <span className="menu-symbol">
-                <i />
-                <i />
-                <i />
-              </span>
+              <svg className="menu-flag" viewBox="0 0 30 20" aria-hidden="true">
+                <path fill="#00853f" d="M0 0h10v20H0z" />
+                <path fill="#fdef42" d="M10 0h10v20H10z" />
+                <path fill="#e31b23" d="M20 0h10v20H20z" />
+                <polygon
+                  fill="#00853f"
+                  points="15.00,6.40 15.82,8.87 18.42,8.89 16.33,10.43 17.12,12.91 15.00,11.40 12.88,12.91 13.67,10.43 11.58,8.89 14.18,8.87"
+                />
+              </svg>
               <span>Menu</span>
             </button>
           </header>

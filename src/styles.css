@@ -1531,3 +1531,17 @@ a.pill-button:active,
     display: none;
   }
 }
+/* Senegal flag beside the Menu label */
+.menu-flag {
+  width: 27px;
+  height: 18px;
+  margin: 0 9px;
+  border-radius: 3px;
+}
+@media (max-width: 760px) {
+  .menu-flag {
+    width: 23px;
+    height: 15px;
+    margin: 0 7px;
+  }
+}
