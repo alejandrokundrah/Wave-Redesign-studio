@@ -133,8 +133,8 @@ export const footer = [
   },
 ] as const;
 
-// Add `photo: '/images/...'` to a founder to show their picture instead of initials.
+// Shown as round avatars in the hero. Without a `photo`, the initials are shown.
 export const founders: { name: string; initials: string; photo?: string }[] = [
-  { name: "Drew Durbin", initials: "DD" },
-  { name: "Lincoln Quirk", initials: "LQ" },
+  { name: "Drew Durbin", initials: "DD", photo: "/images/founders/drew.webp" },
+  { name: "Chris", initials: "C", photo: "/images/founders/chris.webp" },
 ];
