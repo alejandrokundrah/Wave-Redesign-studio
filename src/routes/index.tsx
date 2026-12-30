@@ -18,7 +18,7 @@ import {
 import { Dialog, DialogContent, DialogTitle, DialogDescription } from "@/components/ui/dialog";
 import { business, faq, features, fees, footer, links, steps } from "@/lib/content";
 import { AppleLogo, ExplorerLogo, PlayLogo } from "@/components/store-icons";
-import { Loader, useMotion } from "@/components/motion";
+import { useMotion } from "@/components/motion";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -85,7 +85,6 @@ function Home() {
   }
   return (
     <main className="site-shell">
-      <Loader />
       <div className="scroll-progress" aria-hidden="true" />
       <section className="opening" aria-label="Bienvenue chez Wave">
         <img
