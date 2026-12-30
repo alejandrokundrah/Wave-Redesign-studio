@@ -1,7 +1,7 @@
 import { useEffect } from "react";
 
 const REVEAL =
-  ".section-heading, .page-section > h2, .feature-card, .fee-grid > div, .card-grid > li, .about-section > *, .faq-list details, .cta-card, .site-footer > *";
+  ".section-heading, .page-section > h2, .feature-card, .fee-grid > div, .card-grid > li, .about-section > *, .faq-list details, .cta-card, .site-footer > *, .about-story > *, .investor-list > li";
 
 // Scroll reveals, scroll progress, hero parallax and click ripples.
 export function useMotion() {
