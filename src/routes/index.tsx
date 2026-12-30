@@ -6,7 +6,6 @@ import {
   ArrowDown,
   Play,
   Pause,
-  Globe,
   Banknote,
   Send,
   ReceiptText,
@@ -17,7 +16,7 @@ import {
 } from "lucide-react";
 import { Dialog, DialogContent, DialogTitle, DialogDescription } from "@/components/ui/dialog";
 import { business, faq, features, fees, footer, links, steps } from "@/lib/content";
-import { AppleLogo, PlayLogo } from "@/components/store-icons";
+import { AppleLogo, ExplorerLogo, PlayLogo } from "@/components/store-icons";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -104,7 +103,7 @@ function Home() {
                 <AppleLogo />
               </External>
               <External href={links.english} label="English version">
-                <Globe />
+                <ExplorerLogo />
               </External>
             </div>
           </nav>
