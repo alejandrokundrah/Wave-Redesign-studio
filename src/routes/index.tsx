@@ -4,6 +4,7 @@ import {
   ArrowRight,
   ArrowUpRight,
   ArrowDown,
+  Mouse,
   Play,
   Pause,
   Banknote,
@@ -151,7 +152,7 @@ function Home() {
               <span className="message-time">9:42</span>
             </div>
             <div className="shared-photo">
-              <img src="/images/funding.webp" alt="" />
+              <img src="/images/community.webp" alt="" />
               <span className="reactions">❤️ 🙌 🔥</span>
             </div>
           </div>
@@ -229,15 +230,30 @@ function Home() {
           aria-label="Voir les services"
           onClick={() => scrollTo("services")}
         >
-          <ArrowDown size={18} />
+          <Mouse size={18} />
         </button>
       </section>
 
       <section className="projects-section" id="services">
+        <svg className="card-blobs" aria-hidden="true">
+          <defs>
+            <clipPath id="blob-money" clipPathUnits="objectBoundingBox">
+              <path d="M.49 0H1V.57C.89 .66 .72 .65 .55 .59C.38 .54 .28 .49 .31 .38C.35 .24 .56 .2 .49 0Z M0 .65C.2 .59 .45 .61 .56 .67C.66 .74 .42 .81 .41 1H0Z" />
+            </clipPath>
+            <clipPath id="blob-transfer" clipPathUnits="objectBoundingBox">
+              <path d="M0 0H.46C.5 .2 .76 .29 .73 .45C.69 .59 .42 .62 .19 .63C.07 .64 0 .61 0 .57Z M.5 .66C.66 .61 .85 .67 1 .64V1H.34C.36 .87 .27 .73 .5 .66Z" />
+            </clipPath>
+            <clipPath id="blob-bills" clipPathUnits="objectBoundingBox">
+              <path d="M.37 0H1V.3C.8 .39 .42 .38 .35 .27C.3 .17 .4 .1 .37 0Z M0 .38C.2 .35 .35 .37 .48 .45C.63 .53 .9 .44 .94 .61C.98 .8 .72 .84 .77 1H0Z" />
+            </clipPath>
+          </defs>
+        </svg>
         <div className="section-heading">
           <h2>
-            Wave, c’est des <span className="outline-word">services</span> simples <br />
-            pour <span className="blue-word">tous les jours</span>
+            Wave aide les <span className="outline-word">particuliers</span> &amp;
+            <br />
+            <span className="blue-word">entreprises</span> à gérer leur{" "}
+            <span className="outline-word">argent</span>
           </h2>
           <button className="pill-button" onClick={() => scrollTo("fees")}>
             Voir les tarifs <span className="accent-dot" />
