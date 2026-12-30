@@ -1,15 +1,5 @@
 import { useEffect } from "react";
 
-// Pure CSS exit, so the screen can never get stuck if JavaScript fails.
-export function Loader() {
-  return (
-    <div className="loader" aria-hidden="true">
-      <img src="/favicon.png" alt="" width={101} height={101} />
-      <span className="loader-bar" />
-    </div>
-  );
-}
-
 const REVEAL =
   ".section-heading, .page-section > h2, .feature-card, .fee-grid > div, .card-grid > li, .about-section > *, .faq-list details, .cta-card, .site-footer > *";
 
