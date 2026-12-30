@@ -7,16 +7,13 @@ import {
   Mouse,
   Play,
   Pause,
-  Banknote,
-  Send,
-  ReceiptText,
   ShieldCheck,
   Sparkles,
   Circle,
   Plus,
 } from "lucide-react";
 import { Dialog, DialogContent, DialogTitle, DialogDescription } from "@/components/ui/dialog";
-import { business, faq, features, fees, links, steps } from "@/lib/content";
+import { business, faq, features, fees, founders, links, steps } from "@/lib/content";
 import { AppleLogo, ExplorerLogo, PlayLogo } from "@/components/store-icons";
 import { useMotion } from "@/components/motion";
 import { External, Footer, Logo } from "@/components/site";
@@ -182,15 +179,11 @@ function Home() {
           </div>
           <div className="collaboration">
             <div className="collaboration-icons">
-              <span>
-                <Banknote />
-              </span>
-              <span>
-                <Send />
-              </span>
-              <span>
-                <ReceiptText />
-              </span>
+              {founders.map((founder) => (
+                <span key={founder.name} role="img" aria-label={founder.name} title={founder.name}>
+                  {founder.photo ? <img src={founder.photo} alt="" /> : founder.initials}
+                </span>
+              ))}
             </div>
             <p>L’argent, sans complications //</p>
           </div>

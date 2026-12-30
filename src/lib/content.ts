@@ -132,3 +132,9 @@ export const footer = [
     ],
   },
 ] as const;
+
+// Add `photo: '/images/...'` to a founder to show their picture instead of initials.
+export const founders: { name: string; initials: string; photo?: string }[] = [
+  { name: "Drew Durbin", initials: "DD" },
+  { name: "Lincoln Quirk", initials: "LQ" },
+];
