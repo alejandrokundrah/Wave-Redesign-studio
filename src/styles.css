@@ -1251,3 +1251,4 @@ body { background: var(--card); }
   .photo-side { height: 520px; }
   .sky-photo { height: 530px; }
 }
+.social-buttons svg.store-logo { width: 19px; height: 19px; }

@@ -6,8 +6,6 @@ import {
   ArrowDown,
   Play,
   Pause,
-  Smartphone,
-  Apple,
   Globe,
   Banknote,
   Send,
@@ -19,6 +17,7 @@ import {
 } from "lucide-react";
 import { Dialog, DialogContent, DialogTitle, DialogDescription } from "@/components/ui/dialog";
 import { business, faq, features, fees, footer, links, steps } from "@/lib/content";
+import { AppleLogo, PlayLogo } from "@/components/store-icons";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -99,10 +98,10 @@ function Home() {
             </div>
             <div className="social-buttons">
               <External href={links.playStore} label="Wave sur Google Play">
-                <Smartphone />
+                <PlayLogo />
               </External>
               <External href={links.appStore} label="Wave sur l’App Store">
-                <Apple />
+                <AppleLogo />
               </External>
               <External href={links.english} label="English version">
                 <Globe />
@@ -356,10 +355,10 @@ function Home() {
           <p>L’application est disponible sur Android et iPhone.</p>
           <div className="store-buttons">
             <External className="pill-button" href={links.playStore}>
-              <Smartphone size={16} /> Google Play
+              <PlayLogo size={16} /> Google Play
             </External>
             <External className="pill-button" href={links.appStore}>
-              <Apple size={16} /> App Store
+              <AppleLogo size={16} /> App Store
             </External>
           </div>
         </div>
@@ -441,10 +440,10 @@ function Home() {
           ) : (
             <div className="join-options">
               <External href={links.playStore}>
-                Google Play <Smartphone size={19} />
+                Google Play <PlayLogo size={19} />
               </External>
               <External href={links.appStore}>
-                App Store <Apple size={19} />
+                App Store <AppleLogo size={19} />
               </External>
             </div>
           )}
