@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { footer, links } from "@/lib/content";
+import { footer } from "@/lib/content";
 
 export function Logo() {
   return (
@@ -18,6 +18,13 @@ export function External({
   label?: string;
   children: ReactNode;
 }) {
+  // Pages of this site open in the same tab.
+  if (href.startsWith("/"))
+    return (
+      <a href={href} className={className} aria-label={label}>
+        {children}
+      </a>
+    );
   return (
     <a
       href={href}
@@ -44,11 +51,7 @@ export function Footer() {
           <ul>
             {column.items.map(([label, href]) => (
               <li key={label}>
-                {href === links.about ? (
-                  <a href="/about">{label}</a>
-                ) : (
-                  <External href={href}>{label}</External>
-                )}
+                <External href={href}>{label}</External>
               </li>
             ))}
           </ul>

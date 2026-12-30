@@ -371,7 +371,6 @@ function Home() {
                 ["services", "Services"],
                 ["fees", "Tarifs"],
                 ["how", "Comment ça marche"],
-                ["business", "Entreprises"],
                 ["faq", "Questions fréquentes"],
               ].map(([id, label]) => (
                 <button key={id} onClick={() => scrollTo(id!)}>
@@ -379,6 +378,10 @@ function Home() {
                   <ArrowUpRight />
                 </button>
               ))}
+              <a href="/business">
+                Entreprises
+                <ArrowUpRight />
+              </a>
               <a href="/about">
                 À propos
                 <ArrowUpRight />
