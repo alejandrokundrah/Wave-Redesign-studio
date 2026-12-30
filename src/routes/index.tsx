@@ -9,13 +9,13 @@ import {
   Pause,
   ShieldCheck,
   Sparkles,
-  Circle,
   Plus,
 } from "lucide-react";
 import { Dialog, DialogContent, DialogTitle, DialogDescription } from "@/components/ui/dialog";
 import { business, faq, features, fees, founders, links, steps } from "@/lib/content";
 import { AppleLogo, ExplorerLogo, PlayLogo } from "@/components/store-icons";
 import { useMotion } from "@/components/motion";
+import { HeroPoints } from "@/components/hero-points";
 import { External, Footer, Logo } from "@/components/site";
 
 export const Route = createFileRoute("/")({
@@ -156,18 +156,7 @@ function Home() {
                 <span>simplement.</span>
               </span>
             </h1>
-            <div className="intro-description">
-              <p>
-                <Circle size={15} fill="currentColor" /> Wave, votre allié mobile money{" "}
-                <ArrowRight size={18} />
-              </p>
-              <p>
-                <ArrowDown size={17} /> Dépôts et retraits gratuits
-              </p>
-              <p>
-                &amp; transferts à 1 % <ArrowUpRight size={18} />
-              </p>
-            </div>
+            <HeroPoints />
             <div className="intro-actions">
               <button className="pill-button join-button" onClick={() => setActive("download")}>
                 Télécharger l’appli <span className="accent-dot" />
