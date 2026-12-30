@@ -1941,3 +1941,14 @@ body {
     gap: 24px;
   }
 }
+/* Founder avatars */
+.collaboration-icons span {
+  overflow: hidden;
+  font-size: 0.95em;
+  font-weight: 600;
+}
+.collaboration-icons img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
