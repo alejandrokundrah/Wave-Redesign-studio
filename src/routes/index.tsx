@@ -16,9 +16,10 @@ import {
   Plus,
 } from "lucide-react";
 import { Dialog, DialogContent, DialogTitle, DialogDescription } from "@/components/ui/dialog";
-import { business, faq, features, fees, footer, links, steps } from "@/lib/content";
+import { business, faq, features, fees, links, steps } from "@/lib/content";
 import { AppleLogo, ExplorerLogo, PlayLogo } from "@/components/store-icons";
 import { useMotion } from "@/components/motion";
+import { External, Footer, Logo } from "@/components/site";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -37,36 +38,6 @@ export const Route = createFileRoute("/")({
   }),
   component: Home,
 });
-
-function Logo() {
-  return (
-    <img className="brand-logo" src="/images/wave-logo.png" alt="Wave" width={230} height={101} />
-  );
-}
-
-function External({
-  href,
-  className,
-  label,
-  children,
-}: {
-  href: string;
-  className?: string;
-  label?: string;
-  children: React.ReactNode;
-}) {
-  return (
-    <a
-      href={href}
-      className={className}
-      aria-label={label}
-      target="_blank"
-      rel="noopener noreferrer"
-    >
-      {children}
-    </a>
-  );
-}
 
 function Home() {
   useMotion();
@@ -204,9 +175,9 @@ function Home() {
               <button className="pill-button join-button" onClick={() => setActive("download")}>
                 Télécharger l’appli <span className="accent-dot" />
               </button>
-              <button className="text-button" onClick={() => scrollTo("about")}>
+              <a className="text-button" href="/about">
                 En savoir plus <ArrowRight size={20} />
-              </button>
+              </a>
             </div>
           </div>
           <div className="collaboration">
@@ -348,9 +319,9 @@ function Home() {
           <p className="security-note">
             <ShieldCheck size={20} /> Une sécurité conçue selon les standards internationaux.
           </p>
-          <External className="pill-button" href={links.about}>
+          <a className="pill-button" href="/about">
             Notre mission <span className="accent-dot" />
-          </External>
+          </a>
         </div>
       </section>
 
@@ -393,25 +364,7 @@ function Home() {
         </div>
       </section>
 
-      <footer className="site-footer">
-        <div className="footer-brand">
-          <Logo />
-          <p>Votre allié mobile money.</p>
-        </div>
-        {footer.map((column) => (
-          <nav key={column.title} aria-label={column.title}>
-            <h4>{column.title}</h4>
-            <ul>
-              {column.items.map(([label, href]) => (
-                <li key={label}>
-                  <External href={href}>{label}</External>
-                </li>
-              ))}
-            </ul>
-          </nav>
-        ))}
-        <p className="footer-bottom">© {new Date().getFullYear()} Wave</p>
-      </footer>
+      <Footer />
 
       <Dialog
         open={active !== null}
@@ -437,7 +390,6 @@ function Home() {
                 ["fees", "Tarifs"],
                 ["how", "Comment ça marche"],
                 ["business", "Entreprises"],
-                ["about", "À propos"],
                 ["faq", "Questions fréquentes"],
               ].map(([id, label]) => (
                 <button key={id} onClick={() => scrollTo(id!)}>
@@ -445,6 +397,10 @@ function Home() {
                   <ArrowUpRight />
                 </button>
               ))}
+              <a href="/about">
+                À propos
+                <ArrowUpRight />
+              </a>
             </nav>
           ) : feature ? (
             <>
