@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Keep the website on TanStack Start with reusable UI and semantic styling tokens; this preserves the supported deployment stack.
+- Store photographic media as Lovable Assets pointers, not repository binaries, to keep deployments lightweight.
