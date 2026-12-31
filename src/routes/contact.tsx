@@ -1,13 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import {
-  ArrowRight,
-  ArrowUpRight,
-  Briefcase,
-  FileText,
-  Mail,
-  Phone,
-  ShieldCheck,
-} from "lucide-react";
+import { ArrowRight, ArrowUpRight, Briefcase, FileText, Mail, Phone } from "lucide-react";
 import type { FormEvent } from "react";
 import { External, Footer, Logo } from "@/components/site";
 import { useMotion } from "@/components/motion";
@@ -39,6 +31,26 @@ function writeEmail(event: FormEvent<HTMLFormElement>) {
   const subject = encodeURIComponent(String(data.get("subject")));
   const body = encodeURIComponent(`${data.get("message")}\n\n${data.get("name")}`);
   window.location.href = `mailto:${links.email}?subject=${subject}&body=${body}`;
+}
+
+// A padlock with a hidden code, for the "never share your code" warning.
+function LockArt() {
+  return (
+    <svg viewBox="0 0 48 48" aria-hidden="true">
+      <path
+        d="M15 23v-7a9 9 0 0 1 18 0v7"
+        fill="none"
+        stroke="#0b8fd1"
+        strokeWidth="5"
+        strokeLinecap="round"
+      />
+      <rect x="8" y="21" width="32" height="23" rx="8" fill="#ffc933" />
+      <rect x="12" y="27" width="24" height="11" rx="5.5" fill="#fff" />
+      <circle cx="18" cy="32.5" r="2.3" fill="#111" />
+      <circle cx="24" cy="32.5" r="2.3" fill="#111" />
+      <circle cx="30" cy="32.5" r="2.3" fill="#111" />
+    </svg>
+  );
 }
 
 function Contact() {
@@ -132,7 +144,10 @@ function Contact() {
           </h2>
           <p>Pour une transaction, indiquez la date, le type, le montant et la référence.</p>
           <p className="secret-note">
-            <ShieldCheck size={20} /> Ne communiquez jamais votre code secret.
+            <span className="lock-art">
+              <LockArt />
+            </span>{" "}
+            Ne communiquez jamais votre code secret.
           </p>
           <p>
             Wave vise une première réponse sous 2 jours ouvrés et une résolution sous 15 jours
