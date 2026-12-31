@@ -8,6 +8,10 @@ export const links = {
   business: "/business",
   sales: "https://wkf.ms/3yzaobQ",
   about: "/about",
+  contact: "/contact",
+  phone: "tel:200600",
+  email: "complaints@wave.com",
+  complaints: `${site}/complaints-policy/`,
   careers: `${site}/careers/`,
   blog: `${site}/blog/`,
 };
@@ -110,6 +114,7 @@ export const footer = [
       ["Particuliers", `${site}/`],
       ["Entreprises", links.business],
       ["À propos", links.about],
+      ["Contact", links.contact],
       ["Carrières", links.careers],
       ["Blog", links.blog],
     ],

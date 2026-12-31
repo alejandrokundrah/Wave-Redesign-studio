@@ -386,6 +386,10 @@ function Home() {
                 À propos
                 <ArrowUpRight />
               </a>
+              <a href="/contact">
+                Contact
+                <ArrowUpRight />
+              </a>
             </nav>
           ) : feature ? (
             <>
